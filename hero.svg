@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 350" width="590" height="350" font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070B16"/><stop offset="0.6" stop-color="#0C1A38"/><stop offset="1" stop-color="#123A72"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#247BFF" stop-opacity="0.5"/><stop offset="1" stop-color="#247BFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0E1D40"/><stop offset="1" stop-color="#091226"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="588" height="348" rx="18" fill="url(#card)" stroke="#247BFF" stroke-opacity="0.45" stroke-width="2"/>
+  <circle cx="295" cy="150" r="170" fill="url(#glow)"/>
+
+  <g fill="#9CC2FF">
+    <circle cx="150" cy="40" r="2"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="430" cy="56" r="2"><animate attributeName="opacity" values="1;0.2;1" dur="3.1s" repeatCount="indefinite"/></circle>
+    <circle cx="540" cy="150" r="1.8"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="48" cy="250" r="1.8"><animate attributeName="opacity" values="1;0.3;1" dur="2.8s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <polygon points="110,262 295,292 295,306 110,276" fill="#0A2A5E"/>
+  <polygon points="295,292 480,262 480,276 295,306" fill="#0B2148"/>
+  <polygon points="295,232 480,262 295,292 110,262" fill="#123A72"/>
+  <polygon points="295,244 420,264 295,284 170,264" fill="none" stroke="#247BFF" stroke-opacity="0.7" stroke-width="1.5"/>
+  <polygon points="295,254 360,264 295,274 230,264" fill="none" stroke="#22D3EE" stroke-opacity="0.8" stroke-width="1.5">
+    <animate attributeName="stroke-opacity" values="0.3;1;0.3" dur="2.5s" repeatCount="indefinite"/>
+  </polygon>
+
+  <g stroke="#247BFF" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="5 5" fill="none">
+    <path d="M92,92 L205,130"><animate attributeName="stroke-dashoffset" values="0;-20" dur="1.6s" repeatCount="indefinite"/></path>
+    <path d="M92,190 L205,170"><animate attributeName="stroke-dashoffset" values="0;-20" dur="1.6s" repeatCount="indefinite"/></path>
+    <path d="M500,92 L395,130"><animate attributeName="stroke-dashoffset" values="0;-20" dur="1.6s" repeatCount="indefinite"/></path>
+    <path d="M500,190 L395,170"><animate attributeName="stroke-dashoffset" values="0;-20" dur="1.6s" repeatCount="indefinite"/></path>
+    <path d="M295,60 L295,92"><animate attributeName="stroke-dashoffset" values="0;-20" dur="1.6s" repeatCount="indefinite"/></path>
+  </g>
+
+  <ellipse cx="295" cy="246" rx="150" ry="9" fill="#000" opacity="0.35"/>
+  <rect x="205" y="92" width="190" height="122" rx="9" fill="#1B2740" stroke="#2F4A80" stroke-width="2"/>
+  <rect x="212" y="99" width="176" height="108" rx="5" fill="url(#screen)"/>
+  <circle cx="224" cy="110" r="3" fill="#FF5F56"/><circle cx="234" cy="110" r="3" fill="#FFBD2E"/><circle cx="244" cy="110" r="3" fill="#27C93F"/>
+
+  <rect x="222" y="126" height="7" rx="3.5" fill="#22D3EE" width="0">
+    <animate attributeName="width" values="0;70;70;0" keyTimes="0;0.15;0.9;1" dur="7s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="232" y="142" height="7" rx="3.5" fill="#60A5FA" width="0">
+    <animate attributeName="width" values="0;0;110;110;0" keyTimes="0;0.15;0.3;0.9;1" dur="7s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="232" y="158" height="7" rx="3.5" fill="#A78BFA" width="0">
+    <animate attributeName="width" values="0;0;0;60;60;0" keyTimes="0;0.3;0.4;0.5;0.9;1" dur="7s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="232" y="174" height="7" rx="3.5" fill="#60A5FA" width="0">
+    <animate attributeName="width" values="0;0;0;0;120;120;0" keyTimes="0;0.5;0.5;0.5;0.65;0.9;1" dur="7s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="222" y="190" height="7" rx="3.5" fill="#22D3EE" width="0">
+    <animate attributeName="width" values="0;0;0;0;0;40;40;0" keyTimes="0;0.65;0.65;0.65;0.65;0.75;0.9;1" dur="7s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="268" y="188" width="7" height="11" fill="#22D3EE">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+
+  <polygon points="188,216 412,216 436,238 164,238" fill="#2A3858"/>
+  <rect x="164" y="238" width="272" height="5" rx="2.5" fill="#1B2740"/>
+  <rect x="268" y="222" width="64" height="6" rx="3" fill="#1B2740"/>
+
+  <g font-weight="800" font-size="19" text-anchor="middle">
+    <g>
+      <rect x="40" y="66" width="52" height="52" rx="12" fill="#0B1530" stroke="#FFD43B" stroke-width="2"/>
+      <text x="66" y="99" fill="#FFD43B">Py</text>
+      <animateTransform attributeName="transform" type="translate" values="0,0;0,-8;0,0" dur="4s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="40" y="164" width="52" height="52" rx="12" fill="#0B1530" stroke="#60A5FA" stroke-width="2"/>
+      <text x="66" y="197" fill="#60A5FA">C++</text>
+      <animateTransform attributeName="transform" type="translate" values="0,0;0,8;0,0" dur="4.6s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="498" y="66" width="52" height="52" rx="12" fill="#0B1530" stroke="#F7DF1E" stroke-width="2"/>
+      <text x="524" y="99" fill="#F7DF1E">JS</text>
+      <animateTransform attributeName="transform" type="translate" values="0,0;0,8;0,0" dur="3.8s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="498" y="164" width="52" height="52" rx="12" fill="#0B1530" stroke="#FF9900" stroke-width="2"/>
+      <text x="524" y="197" fill="#FF9900" font-size="16">AWS</text>
+      <animateTransform attributeName="transform" type="translate" values="0,0;0,-8;0,0" dur="5s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="269" y="10" width="52" height="52" rx="12" fill="#0B1530" stroke="#3B82F6" stroke-width="2"/>
+      <text x="295" y="43" fill="#3B82F6">TS</text>
+      <animateTransform attributeName="transform" type="translate" values="0,0;0,6;0,0" dur="4.2s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <text x="295" y="332" font-family="'Courier New', monospace" font-size="13" fill="#22D3EE" text-anchor="middle">while (alive) { learn(); build(); ship(); }</text>
+</svg>
