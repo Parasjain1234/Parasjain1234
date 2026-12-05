@@ -1,11 +1,8 @@
-
 <div align="center">
 
-<!-- HERO BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070B16,50:123A72,100:247BFF&height=220&section=header&text=PARAS%20JAIN&fontSize=60&fontColor=FFFFFF&fontAlignY=38&desc=Aspiring%20Software%20Engineer%20%7C%20AI%20%26%20ML%20Enthusiast&descAlignY=60&descSize=17" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070B16,50:123A72,100:247BFF&height=230&section=header&text=PARAS%20JAIN&fontSize=62&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Software%20Engineer%20in%20the%20Making%20%7C%20Backend%20%26%20AI%2FML&descAlignY=60&descSize=17" width="100%" />
 
-<!-- TYPING ANIMATION -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=247BFF&center=true&vCenter=true&width=700&lines=Building+Intelligent+Systems;Problem+Solver+%7C+850%2B+DSA+Problems;Exploring+AI%2FML+%26+Software+Engineering;Always+Learning+%26+Building" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=247BFF&center=true&vCenter=true&width=750&lines=Building+Intelligent+Systems;850%2B+DSA+Problems+%7C+CodeChef+3%E2%98%85;Full-Stack+%7C+Backend+%7C+Applied+ML;AWS+Certified+x2;Always+Learning+%26+Shipping" />
 
 <br/>
 
@@ -15,9 +12,6 @@
 <a href="https://github.com/Parasjain1234?tab=followers">
   <img src="https://img.shields.io/github/followers/Parasjain1234?style=for-the-badge&color=123A72&label=Followers" />
 </a>
-<a href="https://github.com/Parasjain1234?tab=repositories">
-  <img src="https://img.shields.io/badge/Public%20Repos-Explore-247BFF?style=for-the-badge" />
-</a>
 
 </div>
 
@@ -25,13 +19,17 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 3rd-year **B.Tech CSE (Artificial Intelligence)** student at **KIET Group of Institutions**, Ghaziabad.
-- 💻 Aspiring Software Engineer with a strong foundation in **Data Structures & Algorithms**.
-- 🧠 Solved **850+ DSA problems** across coding platforms.
-- 🏆 **3-Star CodeChef** | Best Global Rank: **50**.
-- 🤖 Interested in **Artificial Intelligence, Machine Learning, and Software Engineering**.
-- ☁️ AWS Certified Cloud Practitioner and AWS Data Engineer Associate.
-- 🚀 Always exploring new technologies and building impactful projects.
+```text
+$ whoami
+> Paras Jain — 3rd-year B.Tech CSE (AI) @ KIET Group of Institutions, Ghaziabad
+> Backend-focused full-stack dev with a strong DSA + applied ML foundation
+> Open to: Software Engineering Internships (Backend / APIs / Agentic AI)
+```
+
+- 🧠 **850+** DSA problems solved | 🏆 **CodeChef 3★** (Best Global Rank: **50**)
+- ☁️ **AWS Certified** — Data Engineer Associate & Cloud Practitioner
+- 🤖 Interested in **Agentic AI, automation, and scalable backend systems**
+- 🚀 Building projects that actually ship, not just sit in repos
 
 ---
 
@@ -39,17 +37,17 @@
 
 <div align="center">
 
-### Languages
+**Languages**<br/>
 <img src="https://skillicons.dev/icons?i=cpp,python,java,c,js,ts" />
 
-### Frontend
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs" />
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" />
 
-### Backend & Database
-<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,prisma" />
+**Backend & Databases**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mysql,mongodb,prisma" />
 
-### Tools & Technologies
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman,aws,vscode" />
+**ML / Cloud / Tools**<br/>
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn,aws,docker,git,github,postman,vscode" />
 
 </div>
 
@@ -57,65 +55,93 @@
 
 ## 🚀 Featured Projects
 
-### 1. Federated Medical Imaging
-**Domain-Generalized Federated Learning for Privacy-Preserving Medical Diagnosis**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- Built a federated learning framework for medical image classification across multiple hospital domains.
-- Explored ERM, FedAvg, FedProx, GroupDRO, and privacy-aware WHFedDG approaches.
-- Achieved **94.21% unseen-hospital accuracy** with GroupDRO.
-- Tech: Python, PyTorch, Federated Learning, ResNet18.
+### 🏥 Federated Medical Imaging
+*Domain-generalized federated learning for privacy-preserving diagnosis*
 
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/Parasjain1234/Federated-Medical-Imaging)
-[![Live Demo](https://img.shields.io/badge/Live-Demo-247BFF?style=for-the-badge&logo=render)](https://federated-medical-imaging-yfr9.onrender.com)
+- Federated framework across multiple hospital domains
+- Compared ERM, FedAvg, FedProx, GroupDRO, WHFedDG
+- **94.21%** unseen-hospital accuracy (GroupDRO)
+- `Python` `PyTorch` `ResNet18`
 
-### 2. Digital Payments Platform
+[![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/Parasjain1234/Federated-Medical-Imaging)
+[![Demo](https://img.shields.io/badge/Live_Demo-247BFF?style=flat-square&logo=render&logoColor=white)](https://federated-medical-imaging-yfr9.onrender.com)
 
-- Developed a digital payments platform with wallet management and peer-to-peer transfers.
-- Implemented JWT authentication, OTP verification, and role-based access control.
-- Tech: Next.js, TypeScript, Express.js, PostgreSQL, Prisma ORM, Docker.
+</td>
+<td width="50%" valign="top">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/Parasjain1234)
+### 💳 Digital Payments Platform
+*Wallet + peer-to-peer transfers*
 
-### 3. TaskFlow REST API
+- JWT auth, OTP verification, role-based access control
+- Wallet management and P2P transfer flow
+- `Next.js` `TypeScript` `Express` `PostgreSQL` `Prisma` `Docker`
 
-- Built a RESTful task management backend with structured API endpoints.
-- Implemented authentication and role-based access control.
-- Tech: Node.js, Express.js, MongoDB, JWT.
+[![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/Parasjain1234/Digital_Payment_Platform)
 
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/Parasjain1234)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ✅ TaskFlow REST API
+*Task management backend*
+
+- Structured REST endpoints
+- Authentication + role-based access control
+- `Node.js` `Express` `MongoDB` `JWT`
+
+[![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/Parasjain1234/RESTful-Backend-API)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔍 ML Projects
+*Applied machine learning*
+
+- **Credit Card Fraud Detection** — classification on imbalanced data
+- **Internet Usage Clustering** — unsupervised segmentation
+- `Python` `Scikit-learn`
+
+[![Fraud](https://img.shields.io/badge/Fraud_Detection-181717?style=flat-square&logo=github)](https://github.com/Parasjain1234/Credit_Card_Fraud_Detection)
+[![Clustering](https://img.shields.io/badge/Clustering-181717?style=flat-square&logo=github)](https://github.com/Parasjain1234/Internet_Usage_Cluster_202401100300167)
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 📊 GitHub Command Center
+## 📊 GitHub Stats
 
 <div align="center">
 
-<!-- GITHUB STATS -->
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Parasjain1234&show_icons=true&hide_border=true&bg_color=070B16&title_color=247BFF&icon_color=FF354F&text_color=FFFFFF&rank_icon=github" />
-
-<!-- TOP LANGUAGES -->
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Parasjain1234&layout=compact&hide_border=true&bg_color=070B16&title_color=247BFF&text_color=FFFFFF" />
+<img width="100%" src="https://streak-stats.demolab.com?user=Parasjain1234&theme=transparent&hide_border=true&background=070B16&ring=247BFF&fire=FF354F&currStreakLabel=247BFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" />
 
 <br/>
 
-<!-- STREAK STATS -->
-<img width="70%" src="https://streak-stats.demolab.com?user=Parasjain1234&theme=transparent&hide_border=true&ring=247BFF&fire=FF354F&currStreakLabel=247BFF&sideLabels=FFFFFF&dates=888888" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Parasjain1234&show_icons=true&hide_border=true&hide_rank=true&count_private=true&include_all_commits=true&bg_color=070B16&title_color=247BFF&icon_color=247BFF&text_color=FFFFFF" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Parasjain1234&layout=compact&langs_count=8&hide_border=true&bg_color=070B16&title_color=247BFF&text_color=FFFFFF" />
 
 <br/>
 
-<!-- PROFILE TROPHIES -->
 <img src="https://github-profile-trophy.vercel.app/?username=Parasjain1234&theme=onedark&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" width="100%" />
 
 </div>
 
 ---
 
-## 🐍 3D Contribution Snake
+## 🐍 Contribution Snake
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/Parasjain1234/Parasjain1234/output/github-contribution-grid-snake-dark.svg" width="100%" />
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Parasjain1234/Parasjain1234/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Parasjain1234/Parasjain1234/output/github-snake.svg" />
+  <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/Parasjain1234/Parasjain1234/output/github-snake-dark.svg" />
+</picture>
 </div>
 
 ---
@@ -124,17 +150,9 @@
 
 <div align="center">
 
-<a href="https://leetcode.com/u/paras__jain1/">
-<img src="https://img.shields.io/badge/LeetCode-paras__jain1-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-</a>
-
-<a href="https://www.codechef.com/users/paras_jain123">
-<img src="https://img.shields.io/badge/CodeChef-3%20Star-5B4638?style=for-the-badge&logo=codechef&logoColor=white" />
-</a>
-
-<a href="https://codeforces.com/profile/PARAS_JAIN_">
-<img src="https://img.shields.io/badge/Codeforces-PARAS__JAIN__-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" />
-</a>
+<a href="https://leetcode.com/u/paras__jain1/"><img src="https://img.shields.io/badge/LeetCode-paras__jain1-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+<a href="https://www.codechef.com/users/paras_jain123"><img src="https://img.shields.io/badge/CodeChef-3%20Star-5B4638?style=for-the-badge&logo=codechef&logoColor=white" /></a>
+<a href="https://codeforces.com/profile/PARAS_JAIN_"><img src="https://img.shields.io/badge/Codeforces-PARAS__JAIN__-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
 
 </div>
 
@@ -142,37 +160,27 @@
 
 ## 🎓 Certifications
 
-- AWS Certified Cloud Practitioner
-- AWS Certified Data Engineer – Associate
-- AI For Everyone – Andrew Ng
-
----
-
-## 🤝 Connect With Me
-
 <div align="center">
 
-<a href="https://www.linkedin.com/in/paras-jain-789057316/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
-
-<a href="mailto:parasjain82668@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<a href="https://github.com/Parasjain1234">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
-</a>
+![AWS CP](https://img.shields.io/badge/AWS-Cloud_Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![AWS DEA](https://img.shields.io/badge/AWS-Data_Engineer_Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![AI4E](https://img.shields.io/badge/AI_For_Everyone-Andrew_Ng-247BFF?style=for-the-badge&logo=coursera&logoColor=white)
 
 </div>
 
 ---
 
+## 🤝 Let's Connect
+
 <div align="center">
 
-### 💡 "Consistency is the key to turning potential into excellence."
+<a href="https://www.linkedin.com/in/paras-jain-789057316/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+&nbsp;&nbsp;
+<a href="mailto:paras2jain89@gmail.com"><img src="https://img.shields.io/badge/Email-070B16?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=070B16" /></a>
 
-**Thanks for visiting my profile!**
+<br/><br/>
+
+### 💡 "Consistency is the key to turning potential into excellence."
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:247BFF,50:123A72,100:070B16&height=120&section=footer" width="100%" />
 
