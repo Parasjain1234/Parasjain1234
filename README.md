@@ -178,7 +178,6 @@ $ whoami
 
 <a href="https://leetcode.com/u/paras__jain1/"><img src="https://img.shields.io/badge/LeetCode-paras__jain1-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
 <a href="https://www.codechef.com/users/paras_jain123"><img src="https://img.shields.io/badge/CodeChef-3%20Star-5B4638?style=for-the-badge&logo=codechef&logoColor=white" /></a>
-<a href="https://codeforces.com/profile/PARAS_JAIN_"><img src="https://img.shields.io/badge/Codeforces-PARAS__JAIN__-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
 
 </div>
 
