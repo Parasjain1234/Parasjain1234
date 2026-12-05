@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070B16,50:123A72,100:247BFF&height=230&section=header&text=PARAS%20JAIN&fontSize=62&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Software%20Engineer%20in%20the%20Making%20%7C%20Backend%20%26%20AI%2FML&descAlignY=60&descSize=17" width="100%" />
+<img src="https://raw.githubusercontent.com/Parasjain1234/Parasjain1234/main/banner.svg" width="100%" alt="Paras Jain" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=247BFF&center=true&vCenter=true&width=750&lines=Building+Intelligent+Systems;850%2B+DSA+Problems+%7C+CodeChef+3%E2%98%85;Full-Stack+%7C+Backend+%7C+Applied+ML;AWS+Certified+x2;Always+Learning+%26+Shipping" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=247BFF&center=true&vCenter=true&width=750&lines=Building+Intelligent+Systems;850%2B+DSA+Problems+%7C+CodeChef+3-Star;Full-Stack+%7C+Backend+%7C+Applied+ML;AWS+Certified+x2;Always+Learning+%26+Shipping" />
 
 <br/>
 
@@ -19,17 +19,31 @@
 
 ## 👨‍💻 About Me
 
+<table>
+<tr>
+<td width="55%" valign="top">
+
 ```text
 $ whoami
-> Paras Jain — 3rd-year B.Tech CSE (AI) @ KIET Group of Institutions, Ghaziabad
+> Paras Jain, 3rd-year B.Tech CSE (AI) student
 > Backend-focused full-stack dev with a strong DSA + applied ML foundation
 > Open to: Software Engineering Internships (Backend / APIs / Agentic AI)
 ```
 
-- 🧠 **850+** DSA problems solved | 🏆 **CodeChef 3★** (Best Global Rank: **50**)
-- ☁️ **AWS Certified** — Data Engineer Associate & Cloud Practitioner
+- 🧠 **850+** DSA problems solved
+- 🏆 **CodeChef 3★** (Best Global Rank: **50**)
+- ☁️ **AWS Certified**: Data Engineer Associate & Cloud Practitioner
 - 🤖 Interested in **Agentic AI, automation, and scalable backend systems**
 - 🚀 Building projects that actually ship, not just sit in repos
+
+</td>
+<td width="45%" align="center" valign="middle">
+
+<img src="https://raw.githubusercontent.com/Parasjain1234/Parasjain1234/main/hero.svg" width="100%" alt="Coding illustration" />
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -102,8 +116,8 @@ $ whoami
 ### 🔍 ML Projects
 *Applied machine learning*
 
-- **Credit Card Fraud Detection** — classification on imbalanced data
-- **Internet Usage Clustering** — unsupervised segmentation
+- **Credit Card Fraud Detection**: classification on imbalanced data
+- **Internet Usage Clustering**: unsupervised segmentation
 - `Python` `Scikit-learn`
 
 [![Fraud](https://img.shields.io/badge/Fraud_Detection-181717?style=flat-square&logo=github)](https://github.com/Parasjain1234/Credit_Card_Fraud_Detection)
@@ -112,6 +126,18 @@ $ whoami
 </td>
 </tr>
 </table>
+
+---
+
+## 🧊 3D Contribution Graph
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Parasjain1234/Parasjain1234/main/profile-3d-contrib/profile-night-rainbow.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Parasjain1234/Parasjain1234/main/profile-3d-contrib/profile-green-animate.svg" />
+  <img alt="3D contribution graph" src="https://raw.githubusercontent.com/Parasjain1234/Parasjain1234/main/profile-3d-contrib/profile-night-rainbow.svg" />
+</picture>
+</div>
 
 ---
 
