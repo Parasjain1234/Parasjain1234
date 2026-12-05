@@ -145,16 +145,11 @@ $ whoami
 
 <div align="center">
 
-<img width="100%" src="https://streak-stats.demolab.com?user=Parasjain1234&theme=transparent&hide_border=true&background=070B16&ring=247BFF&fire=FF354F&currStreakLabel=247BFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" />
+<img width="49%" src="https://raw.githubusercontent.com/Parasjain1234/Parasjain1234/main/profile-summary-card-output/tokyonight/0-profile-details.svg" />
+<img width="49%" src="https://raw.githubusercontent.com/Parasjain1234/Parasjain1234/main/profile-summary-card-output/tokyonight/3-stats.svg" />
 
-<br/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Parasjain1234&show_icons=true&hide_border=true&hide_rank=true&count_private=true&include_all_commits=true&bg_color=070B16&title_color=247BFF&icon_color=247BFF&text_color=FFFFFF" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Parasjain1234&layout=compact&langs_count=8&hide_border=true&bg_color=070B16&title_color=247BFF&text_color=FFFFFF" />
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Parasjain1234&theme=onedark&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" width="100%" />
+<img width="49%" src="https://raw.githubusercontent.com/Parasjain1234/Parasjain1234/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
+<img width="49%" src="https://raw.githubusercontent.com/Parasjain1234/Parasjain1234/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" />
 
 </div>
 
